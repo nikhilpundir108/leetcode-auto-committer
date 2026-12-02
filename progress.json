@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-11-27T15:50:36.270Z",
-  "totalSolved": 376,
+  "lastSyncedAt": "2026-12-02T05:28:23.691Z",
+  "totalSolved": 392,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -142,6 +142,25 @@
           "memory": "47 MB",
           "memoryPercentile": "72.15%",
           "timestamp": 1790756867
+        }
+      ]
+    },
+    "1068": {
+      "frontendId": "1068",
+      "title": "Product Sales Analysis I",
+      "titleSlug": "product-sales-analysis-i",
+      "difficulty": "Easy",
+      "directory": "1068-product-sales-analysis-i",
+      "submissions": [
+        {
+          "submissionId": "2204771847",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "1049 ms",
+          "runtimePercentile": "98.54%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795808162
         }
       ]
     },
@@ -305,6 +324,25 @@
           "memory": "54.4 MB",
           "memoryPercentile": "82.61%",
           "timestamp": 1794129122
+        }
+      ]
+    },
+    "1280": {
+      "frontendId": "1280",
+      "title": "Students and Examinations",
+      "titleSlug": "students-and-examinations",
+      "difficulty": "Easy",
+      "directory": "1280-students-and-examinations",
+      "submissions": [
+        {
+          "submissionId": "2204788155",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "934 ms",
+          "runtimePercentile": "82.98%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795811198
         }
       ]
     },
@@ -525,6 +563,25 @@
           "memory": "44.6 MB",
           "memoryPercentile": "99.50%",
           "timestamp": 1793892057
+        }
+      ]
+    },
+    "1378": {
+      "frontendId": "1378",
+      "title": "Replace Employee ID With The Unique Identifier",
+      "titleSlug": "replace-employee-id-with-the-unique-identifier",
+      "difficulty": "Easy",
+      "directory": "1378-replace-employee-id-with-the-unique-identifier",
+      "submissions": [
+        {
+          "submissionId": "2204769773",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "3462 ms",
+          "runtimePercentile": "5.00%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795807821
         }
       ]
     },
@@ -846,6 +903,35 @@
         }
       ]
     },
+    "1484": {
+      "frontendId": "1484",
+      "title": "Group Sold Products By The Date",
+      "titleSlug": "group-sold-products-by-the-date",
+      "difficulty": "Easy",
+      "directory": "1484-group-sold-products-by-the-date",
+      "submissions": [
+        {
+          "submissionId": "2204802359",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "387 ms",
+          "runtimePercentile": "95.81%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795814392
+        },
+        {
+          "submissionId": "2204802428",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "559 ms",
+          "runtimePercentile": "38.93%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795814413
+        }
+      ]
+    },
     "1502": {
       "frontendId": "1502",
       "title": "Can Make Arithmetic Progression From Sequence",
@@ -901,6 +987,44 @@
           "memory": "42.9 MB",
           "memoryPercentile": "43.08%",
           "timestamp": 1788774676
+        }
+      ]
+    },
+    "1517": {
+      "frontendId": "1517",
+      "title": "Find Users With Valid E-Mails",
+      "titleSlug": "find-users-with-valid-e-mails",
+      "difficulty": "Easy",
+      "directory": "1517-find-users-with-valid-e-mails",
+      "submissions": [
+        {
+          "submissionId": "2204797971",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "735 ms",
+          "runtimePercentile": "83.81%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795813299
+        }
+      ]
+    },
+    "1527": {
+      "frontendId": "1527",
+      "title": "Patients With a Condition",
+      "titleSlug": "patients-with-a-condition",
+      "difficulty": "Easy",
+      "directory": "1527-patients-with-a-condition",
+      "submissions": [
+        {
+          "submissionId": "2204795011",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "339 ms",
+          "runtimePercentile": "94.24%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795812652
         }
       ]
     },
@@ -968,6 +1092,25 @@
           "memory": "46.3 MB",
           "memoryPercentile": "52.10%",
           "timestamp": 1788947679
+        }
+      ]
+    },
+    "1581": {
+      "frontendId": "1581",
+      "title": "Customer Who Visited but Did Not Make Any Transactions",
+      "titleSlug": "customer-who-visited-but-did-not-make-any-transactions",
+      "difficulty": "Easy",
+      "directory": "1581-customer-who-visited-but-did-not-make-any-transactions",
+      "submissions": [
+        {
+          "submissionId": "2204775696",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "1210 ms",
+          "runtimePercentile": "89.72%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795808832
         }
       ]
     },
@@ -1045,6 +1188,44 @@
           "memory": "43.5 MB",
           "memoryPercentile": "91.85%",
           "timestamp": 1789633096
+        }
+      ]
+    },
+    "1661": {
+      "frontendId": "1661",
+      "title": "Average Time of Process per Machine",
+      "titleSlug": "average-time-of-process-per-machine",
+      "difficulty": "Easy",
+      "directory": "1661-average-time-of-process-per-machine",
+      "submissions": [
+        {
+          "submissionId": "2204782304",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "201 ms",
+          "runtimePercentile": "97.85%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795810042
+        }
+      ]
+    },
+    "1667": {
+      "frontendId": "1667",
+      "title": "Fix Names in a Table",
+      "titleSlug": "fix-names-in-a-table",
+      "difficulty": "Easy",
+      "directory": "1667-fix-names-in-a-table",
+      "submissions": [
+        {
+          "submissionId": "2204792736",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "544 ms",
+          "runtimePercentile": "97.62%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795812157
         }
       ]
     },
@@ -4153,6 +4334,54 @@
           "memory": "46.1 MB",
           "memoryPercentile": "32.89%",
           "timestamp": 1795316849
+        }
+      ]
+    },
+    "4125": {
+      "frontendId": "4125",
+      "title": "Find the Mirror Exception",
+      "titleSlug": "find-the-mirror-exception",
+      "difficulty": "Easy",
+      "directory": "4125-find-the-mirror-exception",
+      "submissions": [
+        {
+          "submissionId": "2205513041",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "5 ms",
+          "runtimePercentile": "53.37%",
+          "memory": "45.8 MB",
+          "memoryPercentile": "90.46%",
+          "timestamp": 1795922329
+        }
+      ]
+    },
+    "4126": {
+      "frontendId": "4126",
+      "title": "Count Valid K-Distance Strings",
+      "titleSlug": "count-valid-k-distance-strings",
+      "difficulty": "Medium",
+      "directory": "4126-count-valid-k-distance-strings",
+      "submissions": [
+        {
+          "submissionId": "2205530698",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "34 ms",
+          "runtimePercentile": "55.79%",
+          "memory": "42 MB",
+          "memoryPercentile": "77.65%",
+          "timestamp": 1795923335
+        },
+        {
+          "submissionId": "2205531137",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "35 ms",
+          "runtimePercentile": "48.29%",
+          "memory": "42.4 MB",
+          "memoryPercentile": "23.89%",
+          "timestamp": 1795923361
         }
       ]
     },
@@ -9975,6 +10204,131 @@
           "timestamp": 1795789489
         }
       ]
+    },
+    "0197": {
+      "frontendId": "197",
+      "title": "Rising Temperature",
+      "titleSlug": "rising-temperature",
+      "difficulty": "Easy",
+      "directory": "0197-rising-temperature",
+      "submissions": [
+        {
+          "submissionId": "2204778892",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "465 ms",
+          "runtimePercentile": "75.53%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795809398
+        }
+      ]
+    },
+    "0577": {
+      "frontendId": "577",
+      "title": "Employee Bonus",
+      "titleSlug": "employee-bonus",
+      "difficulty": "Easy",
+      "directory": "0577-employee-bonus",
+      "submissions": [
+        {
+          "submissionId": "2204784545",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "1030 ms",
+          "runtimePercentile": "69.48%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795810486
+        }
+      ]
+    },
+    "0175": {
+      "frontendId": "175",
+      "title": "Combine Two Tables",
+      "titleSlug": "combine-two-tables",
+      "difficulty": "Easy",
+      "directory": "0175-combine-two-tables",
+      "submissions": [
+        {
+          "submissionId": "2204789888",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "330 ms",
+          "runtimePercentile": "97.52%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795811547
+        }
+      ]
+    },
+    "0620": {
+      "frontendId": "620",
+      "title": "Not Boring Movies",
+      "titleSlug": "not-boring-movies",
+      "difficulty": "Easy",
+      "directory": "0620-not-boring-movies",
+      "submissions": [
+        {
+          "submissionId": "2204804199",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "240 ms",
+          "runtimePercentile": "92.17%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795814858
+        },
+        {
+          "submissionId": "2205183607",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "261 ms",
+          "runtimePercentile": "81.00%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1795875891
+        }
+      ]
+    },
+    "0013": {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "titleSlug": "roman-to-integer",
+      "difficulty": "Easy",
+      "directory": "0013-roman-to-integer",
+      "submissions": [
+        {
+          "submissionId": "2205855376",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "5 ms",
+          "runtimePercentile": "81.41%",
+          "memory": "45.9 MB",
+          "memoryPercentile": "65.74%",
+          "timestamp": 1795962702
+        },
+        {
+          "submissionId": "2206531208",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "6 ms",
+          "runtimePercentile": "65.39%",
+          "memory": "45.7 MB",
+          "memoryPercentile": "85.81%",
+          "timestamp": 1796050382
+        },
+        {
+          "submissionId": "2207360726",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "5 ms",
+          "runtimePercentile": "81.41%",
+          "memory": "45.7 MB",
+          "memoryPercentile": "85.81%",
+          "timestamp": 1796145194
+        }
+      ]
     }
   },
   "syncedSubmissionIds": [
@@ -10636,6 +10990,27 @@
     "2204599899",
     "2204601174",
     "2204603198",
-    "2204607656"
+    "2204607656",
+    "2204769773",
+    "2204771847",
+    "2204775696",
+    "2204778892",
+    "2204782304",
+    "2204784545",
+    "2204788155",
+    "2204789888",
+    "2204792736",
+    "2204795011",
+    "2204797971",
+    "2204802359",
+    "2204802428",
+    "2204804199",
+    "2205183607",
+    "2205513041",
+    "2205530698",
+    "2205531137",
+    "2205855376",
+    "2206531208",
+    "2207360726"
   ]
 }

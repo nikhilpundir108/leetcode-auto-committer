@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **376** | **232** | **132** | **10** | **2026-11-27 21:20:36 IST** |
+| **392** | **247** | **133** | **10** | **2026-12-02 10:58:23 IST** |
 
 ---
 
@@ -29,6 +29,7 @@
 | 0008 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | [Java](./0008-string-to-integer-atoi/solution.java) | `🟡 Medium` | 2 ms | 43.4 MB | 2026-10-21 |
 | 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [Java](./0009-palindrome-number/solution.java) | `🟢 Easy` | 15 ms | 45.1 MB | 2026-11-06 |
 | 0011 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | [Java](./0011-container-with-most-water/solution.java) | `🟡 Medium` | 5 ms | 77.2 MB | 2026-08-19 |
+| 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | [Java](./0013-roman-to-integer/solution.java) | `🟢 Easy` | 5 ms | 45.7 MB | 2026-12-01 |
 | 0014 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | [Java](./0014-longest-common-prefix/solution.java) | `🟢 Easy` | 1 ms | 43.1 MB | 2026-07-31 |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | [Java](./0015-3sum/solution.java) | `🟡 Medium` | 30 ms | 59.2 MB | 2026-09-05 |
 | 0019 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | [Java](./0019-remove-nth-node-from-end-of-list/solution.java) | `🟡 Medium` | 0 ms | 43.3 MB | 2026-07-28 |
@@ -109,7 +110,9 @@
 | 0168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | [Java](./0168-excel-sheet-column-title/solution.java) | `🟢 Easy` | 0 ms | 42.1 MB | 2026-10-27 |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | [Java](./0169-majority-element/solution.java) | `🟢 Easy` | 15 ms | 52.4 MB | 2026-09-02 |
 | 0171 | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | [Java](./0171-excel-sheet-column-number/solution.java) | `🟢 Easy` | 1 ms | 43.5 MB | 2026-09-20 |
+| 0175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | [MySQL](./0175-combine-two-tables/solution.sql) | `🟢 Easy` | 330 ms | 0B | 2026-11-28 |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | [Java](./0189-rotate-array/solution.java) | `🟡 Medium` | 1 ms | 61.5 MB | 2026-08-03 |
+| 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | [MySQL](./0197-rising-temperature/solution.sql) | `🟢 Easy` | 465 ms | 0B | 2026-11-28 |
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Java](./0199-binary-tree-right-side-view/solution.java) | `🟡 Medium` | 0 ms | 43.4 MB | 2026-09-23 |
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | [Java](./0202-happy-number/solution.java) | `🟢 Easy` | 1 ms | 42.5 MB | 2026-09-11 |
 | 0205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | [Java](./0205-isomorphic-strings/solution.java) | `🟢 Easy` | 17 ms | 44 MB | 2026-08-01 |
@@ -185,10 +188,12 @@
 | 0563 | [Binary Tree Tilt](https://leetcode.com/problems/binary-tree-tilt/) | [Java](./0563-binary-tree-tilt/solution.java) | `🟢 Easy` | 0 ms | 46.2 MB | 2026-10-22 |
 | 0567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | [Java](./0567-permutation-in-string/solution.java) | `🟡 Medium` | 6 ms | 44 MB | 2026-09-19 |
 | 0575 | [Distribute Candies](https://leetcode.com/problems/distribute-candies/) | [Java](./0575-distribute-candies/solution.java) | `🟢 Easy` | 39 ms | 48.2 MB | 2026-11-11 |
+| 0577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | [MySQL](./0577-employee-bonus/solution.sql) | `🟢 Easy` | 1030 ms | 0B | 2026-11-28 |
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | [MySQL](./0584-find-customer-referee/solution.sql) | `🟢 Easy` | 434 ms | 0B | 2026-11-27 |
 | 0594 | [Longest Harmonious Subsequence](https://leetcode.com/problems/longest-harmonious-subsequence/) | [Java](./0594-longest-harmonious-subsequence/solution.java) | `🟢 Easy` | 15 ms | 48.4 MB | 2026-09-16 |
 | 0595 | [Big Countries](https://leetcode.com/problems/big-countries/) | [MySQL](./0595-big-countries/solution.sql) | `🟢 Easy` | 266 ms | 0B | 2026-11-27 |
 | 0605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | [Java](./0605-can-place-flowers/solution.java) | `🟢 Easy` | 1 ms | 47.7 MB | 2026-11-25 |
+| 0620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | [MySQL](./0620-not-boring-movies/solution.sql) | `🟢 Easy` | 261 ms | 0B | 2026-11-28 |
 | 0637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | [Java](./0637-average-of-levels-in-binary-tree/solution.java) | `🟢 Easy` | 2 ms | 48 MB | 2026-11-14 |
 | 0643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | [Java](./0643-maximum-average-subarray-i/solution.java) | `🟢 Easy` | 5 ms | 69.4 MB | 2026-07-11 |
 | 0645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | [Java](./0645-set-mismatch/solution.java) | `🟢 Easy` | 2 ms | 47.3 MB | 2026-11-05 |
@@ -234,6 +239,7 @@
 | 1015 | [Smallest Integer Divisible by K](https://leetcode.com/problems/smallest-integer-divisible-by-k/) | [Java](./1015-smallest-integer-divisible-by-k/solution.java) | `🟡 Medium` | 2 ms | 41.8 MB | 2026-11-13 |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | [Java](./1021-remove-outermost-parentheses/solution.java) | `🟢 Easy` | 3 ms | 43.2 MB | 2026-10-08 |
 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | [Java](./1047-remove-all-adjacent-duplicates-in-string/solution.java) | `🟢 Easy` | 35 ms | 47 MB | 2026-09-30 |
+| 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | [MySQL](./1068-product-sales-analysis-i/solution.sql) | `🟢 Easy` | 1049 ms | 0B | 2026-11-28 |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | [Java](./1108-defanging-an-ip-address/solution.java) | `🟢 Easy` | 0 ms | 42.8 MB | 2026-09-07 |
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/) | [Java](./1111-maximum-nesting-depth-of-two-valid-parentheses-strings/solution.java) | `🟡 Medium` | 1 ms | 45.5 MB | 2026-09-30 |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | [MySQL](./1148-article-views-i/solution.sql) | `🟢 Easy` | 635 ms | 0B | 2026-11-27 |
@@ -241,6 +247,7 @@
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | [Java](./1207-unique-number-of-occurrences/solution.java) | `🟢 Easy` | 2 ms | 43.6 MB | 2026-09-11 |
 | 1221 | [Split a String in Balanced Strings](https://leetcode.com/problems/split-a-string-in-balanced-strings/) | [Java](./1221-split-a-string-in-balanced-strings/solution.java) | `🟢 Easy` | 0 ms | 41.9 MB | 2026-11-15 |
 | 1267 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | [Java](./1267-count-servers-that-communicate/solution.java) | `🟡 Medium` | 3 ms | 54.4 MB | 2026-11-08 |
+| 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | [MySQL](./1280-students-and-examinations/solution.sql) | `🟢 Easy` | 934 ms | 0B | 2026-11-28 |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | [Java](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/solution.java) | `🟢 Easy` | 0 ms | 42.3 MB | 2026-09-07 |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) | [Java](./1283-find-the-smallest-divisor-given-a-threshold/solution.java) | `🟡 Medium` | 6 ms | 51.1 MB | 2026-04-09 |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | [Java](./1295-find-numbers-with-even-number-of-digits/solution.java) | `🟢 Easy` | 1 ms | 44.8 MB | 2026-09-01 |
@@ -251,6 +258,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | [Java](./1351-count-negative-numbers-in-a-sorted-matrix/solution.java) | `🟢 Easy` | 1 ms | 46.9 MB | 2026-09-15 |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | [Java](./1352-product-of-the-last-k-numbers/solution.java) | `🟡 Medium` | 20 ms | 95.9 MB | 2026-11-24 |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | [Java](./1365-how-many-numbers-are-smaller-than-the-current-number/solution.java) | `🟢 Easy` | 7 ms | 44.6 MB | 2026-11-05 |
+| 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | [MySQL](./1378-replace-employee-id-with-the-unique-identifier/solution.sql) | `🟢 Easy` | 3462 ms | 0B | 2026-11-28 |
 | 1380 | [Lucky Numbers in a Matrix](https://leetcode.com/problems/lucky-numbers-in-a-matrix/) | [Java](./1380-lucky-numbers-in-a-matrix/solution.java) | `🟢 Easy` | 3 ms | 47 MB | 2026-09-09 |
 | 1385 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | [Java](./1385-find-the-distance-value-between-two-arrays/solution.java) | `🟢 Easy` | 2 ms | 46.1 MB | 2026-11-05 |
 | 1399 | [Count Largest Group](https://leetcode.com/problems/count-largest-group/) | [Java](./1399-count-largest-group/solution.java) | `🟢 Easy` | 8 ms | 43.2 MB | 2026-09-13 |
@@ -263,14 +271,20 @@
 | 1477 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) | [Java](./1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/solution.java) | `🟡 Medium` | 5 ms | 91.3 MB | 2026-09-29 |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | [Java](./1480-running-sum-of-1d-array/solution.java) | `🟢 Easy` | 0 ms | 43.9 MB | 2026-09-01 |
 | 1482 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | [Java](./1482-minimum-number-of-days-to-make-m-bouquets/solution.java) | `🟡 Medium` | 16 ms | 82.6 MB | 2026-09-03 |
+| 1484 | [Group Sold Products By The Date](https://leetcode.com/problems/group-sold-products-by-the-date/) | [MySQL](./1484-group-sold-products-by-the-date/solution.sql) | `🟢 Easy` | 559 ms | 0B | 2026-11-28 |
 | 1502 | [Can Make Arithmetic Progression From Sequence](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/) | [Java](./1502-can-make-arithmetic-progression-from-sequence/solution.java) | `🟢 Easy` | 5 ms | 43.3 MB | 2026-11-06 |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | [Java](./1512-number-of-good-pairs/solution.java) | `🟢 Easy` | 1 ms | 42.9 MB | 2026-09-07 |
+| 1517 | [Find Users With Valid E-Mails](https://leetcode.com/problems/find-users-with-valid-e-mails/) | [MySQL](./1517-find-users-with-valid-e-mails/solution.sql) | `🟢 Easy` | 735 ms | 0B | 2026-11-28 |
+| 1527 | [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/) | [MySQL](./1527-patients-with-a-condition/solution.sql) | `🟢 Easy` | 339 ms | 0B | 2026-11-28 |
 | 1539 | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number/) | [Java](./1539-kth-missing-positive-number/solution.java) | `🟢 Easy` | 0 ms | 44.7 MB | 2026-04-09 |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | [Java](./1541-minimum-insertions-to-balance-a-parentheses-string/solution.java) | `🟡 Medium` | 8 ms | 47.6 MB | 2026-10-09 |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | [Java](./1572-matrix-diagonal-sum/solution.java) | `🟢 Easy` | 0 ms | 46.3 MB | 2026-09-09 |
+| 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | [MySQL](./1581-customer-who-visited-but-did-not-make-any-transactions/solution.sql) | `🟢 Easy` | 1210 ms | 0B | 2026-11-28 |
 | 1590 | [Make Sum Divisible by P](https://leetcode.com/problems/make-sum-divisible-by-p/) | [Java](./1590-make-sum-divisible-by-p/solution.java) | `🟡 Medium` | 34 ms | 98.7 MB | 2026-10-28 |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | [Java](./1614-maximum-nesting-depth-of-the-parentheses/solution.java) | `🟢 Easy` | 0 ms | 42.9 MB | 2026-09-28 |
 | 1652 | [Defuse the Bomb](https://leetcode.com/problems/defuse-the-bomb/) | [Java](./1652-defuse-the-bomb/solution.java) | `🟢 Easy` | 0 ms | 43.5 MB | 2026-09-17 |
+| 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | [MySQL](./1661-average-time-of-process-per-machine/solution.sql) | `🟢 Easy` | 201 ms | 0B | 2026-11-28 |
+| 1667 | [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | [MySQL](./1667-fix-names-in-a-table/solution.sql) | `🟢 Easy` | 544 ms | 0B | 2026-11-28 |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | [Java](./1672-richest-customer-wealth/solution.java) | `🟢 Easy` | 0 ms | 44.3 MB | 2026-09-01 |
 | 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | [MySQL](./1683-invalid-tweets/solution.sql) | `🟢 Easy` | 535 ms | 0B | 2026-11-27 |
 | 1700 | [Number of Students Unable to Eat Lunch](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/) | [Java](./1700-number-of-students-unable-to-eat-lunch/solution.java) | `🟢 Easy` | 0 ms | 42.5 MB | 2026-10-29 |
@@ -393,6 +407,8 @@
 | 4116 | [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | [Java](./4116-assign-umbrella-on-rainy-days/solution.java) | `🟢 Easy` | 2 ms | 47 MB | 2026-11-21 |
 | 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | [Java](./4117-minimum-range-after-sum-operations/solution.java) | `🟡 Medium` | 2 ms | 42.2 MB | 2026-11-21 |
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [Java](./4120-count-dominant-elements/solution.java) | `🟢 Easy` | 1 ms | 46.1 MB | 2026-11-22 |
+| 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [Java](./4125-find-the-mirror-exception/solution.java) | `🟢 Easy` | 5 ms | 45.8 MB | 2026-11-29 |
+| 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [Java](./4126-count-valid-k-distance-strings/solution.java) | `🟡 Medium` | 35 ms | 42.4 MB | 2026-11-29 |
 | 101210 | [Three Fibonacci Sum](https://leetcode.com/problems/three-fibonacci-sum/) | [Java](./101210-three-fibonacci-sum/solution.java) | `Unknown` | 1 ms | 42.4 MB | 2026-10-11 |
 | 101228 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [Java](./101228-count-consistent-subarrays-i/solution.java) | `Unknown` | 2 ms | 46 MB | 2026-11-15 |
 
