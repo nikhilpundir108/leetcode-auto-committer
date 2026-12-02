@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **392** | **247** | **133** | **10** | **2026-12-02 10:58:23 IST** |
+| **394** | **249** | **133** | **10** | **2026-12-02 15:16:18 IST** |
 
 ---
 
@@ -111,6 +111,8 @@
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | [Java](./0169-majority-element/solution.java) | `🟢 Easy` | 15 ms | 52.4 MB | 2026-09-02 |
 | 0171 | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | [Java](./0171-excel-sheet-column-number/solution.java) | `🟢 Easy` | 1 ms | 43.5 MB | 2026-09-20 |
 | 0175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | [MySQL](./0175-combine-two-tables/solution.sql) | `🟢 Easy` | 330 ms | 0B | 2026-11-28 |
+| 0181 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | [MySQL](./0181-employees-earning-more-than-their-managers/solution.sql) | `🟢 Easy` | 420 ms | 0B | 2026-12-02 |
+| 0182 | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | [MySQL](./0182-duplicate-emails/solution.sql) | `🟢 Easy` | 445 ms | 0B | 2026-12-02 |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | [Java](./0189-rotate-array/solution.java) | `🟡 Medium` | 1 ms | 61.5 MB | 2026-08-03 |
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | [MySQL](./0197-rising-temperature/solution.sql) | `🟢 Easy` | 465 ms | 0B | 2026-11-28 |
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Java](./0199-binary-tree-right-side-view/solution.java) | `🟡 Medium` | 0 ms | 43.4 MB | 2026-09-23 |

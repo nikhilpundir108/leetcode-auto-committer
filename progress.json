@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-02T05:28:23.691Z",
-  "totalSolved": 392,
+  "lastSyncedAt": "2026-12-02T09:46:18.362Z",
+  "totalSolved": 394,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -10329,6 +10329,44 @@
           "timestamp": 1796145194
         }
       ]
+    },
+    "0181": {
+      "frontendId": "181",
+      "title": "Employees Earning More Than Their Managers",
+      "titleSlug": "employees-earning-more-than-their-managers",
+      "difficulty": "Easy",
+      "directory": "0181-employees-earning-more-than-their-managers",
+      "submissions": [
+        {
+          "submissionId": "2207668038",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "420 ms",
+          "runtimePercentile": "60.03%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1796191074
+        }
+      ]
+    },
+    "0182": {
+      "frontendId": "182",
+      "title": "Duplicate Emails",
+      "titleSlug": "duplicate-emails",
+      "difficulty": "Easy",
+      "directory": "0182-duplicate-emails",
+      "submissions": [
+        {
+          "submissionId": "2207673497",
+          "language": "mysql",
+          "file": "solution.sql",
+          "runtime": "445 ms",
+          "runtimePercentile": "46.97%",
+          "memory": "0B",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1796191537
+        }
+      ]
     }
   },
   "syncedSubmissionIds": [
@@ -11011,6 +11049,8 @@
     "2205531137",
     "2205855376",
     "2206531208",
-    "2207360726"
+    "2207360726",
+    "2207668038",
+    "2207673497"
   ]
 }
