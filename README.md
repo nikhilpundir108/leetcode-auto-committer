@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **394** | **249** | **133** | **10** | **2026-12-02 15:16:18 IST** |
+| **396** | **250** | **134** | **10** | **2026-12-03 19:38:26 IST** |
 
 ---
 
@@ -170,6 +170,7 @@
 | 0415 | [Add Strings](https://leetcode.com/problems/add-strings/) | [Java](./0415-add-strings/solution.java) | `🟢 Easy` | 2 ms | 44 MB | 2026-09-20 |
 | 0438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | [Java](./0438-find-all-anagrams-in-a-string/solution.java) | `🟡 Medium` | 63 ms | 48.1 MB | 2026-10-07 |
 | 0441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | [Java](./0441-arranging-coins/solution.java) | `🟢 Easy` | 1 ms | 42.9 MB | 2026-09-20 |
+| 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | [Java](./0443-string-compression/solution.java) | `🟡 Medium` | 1 ms | 44.8 MB | 2026-12-02 |
 | 0448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [Java](./0448-find-all-numbers-disappeared-in-an-array/solution.java) | `🟢 Easy` | 21 ms | 73.9 MB | 2026-11-05 |
 | 0450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | [Java](./0450-delete-node-in-a-bst/solution.java) | `🟡 Medium` | 0 ms | 47.4 MB | 2026-10-09 |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [Java](./0453-minimum-moves-to-equal-array-elements/solution.java) | `🟡 Medium` | 2 ms | 46.6 MB | 2026-11-03 |
@@ -242,6 +243,7 @@
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | [Java](./1021-remove-outermost-parentheses/solution.java) | `🟢 Easy` | 3 ms | 43.2 MB | 2026-10-08 |
 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | [Java](./1047-remove-all-adjacent-duplicates-in-string/solution.java) | `🟢 Easy` | 35 ms | 47 MB | 2026-09-30 |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | [MySQL](./1068-product-sales-analysis-i/solution.sql) | `🟢 Easy` | 1049 ms | 0B | 2026-11-28 |
+| 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | [Java](./1071-greatest-common-divisor-of-strings/solution.java) | `🟢 Easy` | 1 ms | 43.2 MB | 2026-12-02 |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | [Java](./1108-defanging-an-ip-address/solution.java) | `🟢 Easy` | 0 ms | 42.8 MB | 2026-09-07 |
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/) | [Java](./1111-maximum-nesting-depth-of-two-valid-parentheses-strings/solution.java) | `🟡 Medium` | 1 ms | 45.5 MB | 2026-09-30 |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | [MySQL](./1148-article-views-i/solution.sql) | `🟢 Easy` | 635 ms | 0B | 2026-11-27 |

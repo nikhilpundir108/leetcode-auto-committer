@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-02T09:46:18.362Z",
-  "totalSolved": 394,
+  "lastSyncedAt": "2026-12-03T14:08:26.752Z",
+  "totalSolved": 396,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -161,6 +161,25 @@
           "memory": "0B",
           "memoryPercentile": "100.00%",
           "timestamp": 1795808162
+        }
+      ]
+    },
+    "1071": {
+      "frontendId": "1071",
+      "title": "Greatest Common Divisor of Strings",
+      "titleSlug": "greatest-common-divisor-of-strings",
+      "difficulty": "Easy",
+      "directory": "1071-greatest-common-divisor-of-strings",
+      "submissions": [
+        {
+          "submissionId": "2207917934",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "95.36%",
+          "memory": "43.2 MB",
+          "memoryPercentile": "54.42%",
+          "timestamp": 1796217138
         }
       ]
     },
@@ -10367,6 +10386,25 @@
           "timestamp": 1796191537
         }
       ]
+    },
+    "0443": {
+      "frontendId": "443",
+      "title": "String Compression",
+      "titleSlug": "string-compression",
+      "difficulty": "Medium",
+      "directory": "0443-string-compression",
+      "submissions": [
+        {
+          "submissionId": "2207927549",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "99.93%",
+          "memory": "44.8 MB",
+          "memoryPercentile": "72.36%",
+          "timestamp": 1796218024
+        }
+      ]
     }
   },
   "syncedSubmissionIds": [
@@ -11051,6 +11089,8 @@
     "2206531208",
     "2207360726",
     "2207668038",
-    "2207673497"
+    "2207673497",
+    "2207917934",
+    "2207927549"
   ]
 }
