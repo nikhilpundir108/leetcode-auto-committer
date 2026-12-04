@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **396** | **250** | **134** | **10** | **2026-12-03 19:38:26 IST** |
+| **396** | **250** | **134** | **10** | **2026-12-04 14:53:37 IST** |
 
 ---
 
@@ -170,7 +170,7 @@
 | 0415 | [Add Strings](https://leetcode.com/problems/add-strings/) | [Java](./0415-add-strings/solution.java) | `🟢 Easy` | 2 ms | 44 MB | 2026-09-20 |
 | 0438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | [Java](./0438-find-all-anagrams-in-a-string/solution.java) | `🟡 Medium` | 63 ms | 48.1 MB | 2026-10-07 |
 | 0441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | [Java](./0441-arranging-coins/solution.java) | `🟢 Easy` | 1 ms | 42.9 MB | 2026-09-20 |
-| 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | [Java](./0443-string-compression/solution.java) | `🟡 Medium` | 1 ms | 44.8 MB | 2026-12-02 |
+| 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | [Java](./0443-string-compression/solution.java) | `🟡 Medium` | 1 ms | 45.1 MB | 2026-12-03 |
 | 0448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [Java](./0448-find-all-numbers-disappeared-in-an-array/solution.java) | `🟢 Easy` | 21 ms | 73.9 MB | 2026-11-05 |
 | 0450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | [Java](./0450-delete-node-in-a-bst/solution.java) | `🟡 Medium` | 0 ms | 47.4 MB | 2026-10-09 |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [Java](./0453-minimum-moves-to-equal-array-elements/solution.java) | `🟡 Medium` | 2 ms | 46.6 MB | 2026-11-03 |

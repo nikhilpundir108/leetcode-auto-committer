@@ -65,6 +65,6 @@ After modifying the input array in-place, the first 4 characters of chars should
 
 - **Language:** Java
 - **Runtime:** 1 ms (Beats 99.93%)
-- **Memory:** 44.8 MB (Beats 72.36%)
-- **Submission Date:** 2026-12-02 18:57:04 IST
+- **Memory:** 45.1 MB (Beats 37.85%)
+- **Submission Date:** 2026-12-03 20:54:14 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/string-compression/)
