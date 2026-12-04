@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-04T09:23:37.593Z",
-  "totalSolved": 396,
+  "lastSyncedAt": "2026-12-04T20:05:13.679Z",
+  "totalSolved": 397,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -3968,6 +3968,25 @@
           "memory": "42 MB",
           "memoryPercentile": "99.12%",
           "timestamp": 1788929425
+        }
+      ]
+    },
+    "3884": {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "titleSlug": "first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "directory": "3884-first-matching-character-from-both-ends",
+      "submissions": [
+        {
+          "submissionId": "2209345854",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "82.46%",
+          "memory": "42.7 MB",
+          "memoryPercentile": "85.84%",
+          "timestamp": 1796389727
         }
       ]
     },
@@ -11102,6 +11121,7 @@
     "2207673497",
     "2207917934",
     "2207927549",
-    "2208723248"
+    "2208723248",
+    "2209345854"
   ]
 }

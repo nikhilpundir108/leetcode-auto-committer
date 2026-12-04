@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **396** | **250** | **134** | **10** | **2026-12-04 14:53:37 IST** |
+| **397** | **251** | **134** | **10** | **2026-12-05 01:35:13 IST** |
 
 ---
 
@@ -396,6 +396,7 @@
 | 3783 | [Mirror Distance of an Integer](https://leetcode.com/problems/mirror-distance-of-an-integer/) | [Java](./3783-mirror-distance-of-an-integer/solution.java) | `🟢 Easy` | 1 ms | 42.6 MB | 2026-09-08 |
 | 3870 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | [Java](./3870-count-commas-in-range/solution.java) | `🟢 Easy` | 1 ms | 42.7 MB | 2026-09-08 |
 | 3871 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | [Java](./3871-count-commas-in-range-ii/solution.java) | `🟡 Medium` | 1 ms | 42 MB | 2026-09-09 |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [Java](./3884-first-matching-character-from-both-ends/solution.java) | `🟢 Easy` | 1 ms | 42.7 MB | 2026-12-04 |
 | 3903 | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i/) | [Java](./3903-smallest-stable-index-i/solution.java) | `🟢 Easy` | 1 ms | 45.9 MB | 2026-11-03 |
 | 3963 | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | [Java](./3963-create-grid-with-exactly-one-path/solution.java) | `🟢 Easy` | 2 ms | 46.2 MB | 2026-11-03 |
 | 3979 | [Maximum Valid Pair Sum](https://leetcode.com/problems/maximum-valid-pair-sum/) | [Java](./3979-maximum-valid-pair-sum/solution.java) | `🟡 Medium` | 2 ms | 118.6 MB | 2026-10-28 |
