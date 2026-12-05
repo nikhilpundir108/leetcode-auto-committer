@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-04T20:05:13.679Z",
-  "totalSolved": 397,
+  "lastSyncedAt": "2026-12-05T14:54:46.447Z",
+  "totalSolved": 400,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -3808,6 +3808,25 @@
         }
       ]
     },
+    "3561": {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "titleSlug": "resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "directory": "3561-resulting-string-after-adjacent-removals",
+      "submissions": [
+        {
+          "submissionId": "2209891309",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "93 ms",
+          "runtimePercentile": "66.06%",
+          "memory": "47.5 MB",
+          "memoryPercentile": "76.15%",
+          "timestamp": 1796463939
+        }
+      ]
+    },
     "3723": {
       "frontendId": "3723",
       "title": "Maximize Sum of Squares of Digits",
@@ -5005,6 +5024,16 @@
           "memory": "47.2 MB",
           "memoryPercentile": "24.25%",
           "timestamp": 1791642723
+        },
+        {
+          "submissionId": "2209895005",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "2 ms",
+          "runtimePercentile": "99.41%",
+          "memory": "46.9 MB",
+          "memoryPercentile": "27.30%",
+          "timestamp": 1796464374
         }
       ]
     },
@@ -10434,6 +10463,54 @@
           "timestamp": 1796311454
         }
       ]
+    },
+    "0232": {
+      "frontendId": "232",
+      "title": "Implement Queue using Stacks",
+      "titleSlug": "implement-queue-using-stacks",
+      "difficulty": "Easy",
+      "directory": "0232-implement-queue-using-stacks",
+      "submissions": [
+        {
+          "submissionId": "2209993706",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "42.6 MB",
+          "memoryPercentile": "23.09%",
+          "timestamp": 1796476560
+        }
+      ]
+    },
+    "0706": {
+      "frontendId": "706",
+      "title": "Design HashMap",
+      "titleSlug": "design-hashmap",
+      "difficulty": "Easy",
+      "directory": "0706-design-hashmap",
+      "submissions": [
+        {
+          "submissionId": "2209996874",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "35 ms",
+          "runtimePercentile": "44.57%",
+          "memory": "57 MB",
+          "memoryPercentile": "46.14%",
+          "timestamp": 1796476908
+        },
+        {
+          "submissionId": "2209998228",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "36 ms",
+          "runtimePercentile": "33.26%",
+          "memory": "56.8 MB",
+          "memoryPercentile": "56.26%",
+          "timestamp": 1796477056
+        }
+      ]
     }
   },
   "syncedSubmissionIds": [
@@ -11122,6 +11199,11 @@
     "2207917934",
     "2207927549",
     "2208723248",
-    "2209345854"
+    "2209345854",
+    "2209891309",
+    "2209895005",
+    "2209993706",
+    "2209996874",
+    "2209998228"
   ]
 }

@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **397** | **251** | **134** | **10** | **2026-12-05 01:35:13 IST** |
+| **400** | **253** | **135** | **10** | **2026-12-05 20:24:46 IST** |
 
 ---
 
@@ -19,7 +19,7 @@
 
 | # | Title | Solution | Difficulty | Runtime | Memory | Solved Date |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|
-| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Java](./0001-two-sum/solution.java) | `🟢 Easy` | 0 ms | 47.2 MB | 2026-10-10 |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Java](./0001-two-sum/solution.java) | `🟢 Easy` | 2 ms | 46.9 MB | 2026-12-05 |
 | 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [Java](./0002-add-two-numbers/solution.java) | `🟡 Medium` | 2 ms | 46 MB | 2026-10-18 |
 | 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Java](./0003-longest-substring-without-repeating-characters/solution.java) | `🟡 Medium` | 65 ms | 47.7 MB | 2026-08-24 |
 | 0004 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | [Java](./0004-median-of-two-sorted-arrays/solution.java) | `🔴 Hard` | 7 ms | 48.7 MB | 2025-11-03 |
@@ -130,6 +130,7 @@
 | 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | [Java](./0229-majority-element-ii/solution.java) | `🟡 Medium` | 15 ms | 52.7 MB | 2026-11-10 |
 | 0230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [Java](./0230-kth-smallest-element-in-a-bst/solution.java) | `🟡 Medium` | 0 ms | 46.8 MB | 2026-10-09 |
 | 0231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | [Java](./0231-power-of-two/solution.java) | `🟢 Easy` | 1 ms | 42.4 MB | 2026-10-07 |
+| 0232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | [Java](./0232-implement-queue-using-stacks/solution.java) | `🟢 Easy` | 0 ms | 42.6 MB | 2026-12-05 |
 | 0234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | [Java](./0234-palindrome-linked-list/solution.java) | `🟢 Easy` | 4 ms | 94.6 MB | 2026-09-15 |
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | [Java](./0235-lowest-common-ancestor-of-a-binary-search-tree/solution.java) | `🟡 Medium` | 6 ms | 47.8 MB | 2026-10-09 |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [Java](./0236-lowest-common-ancestor-of-a-binary-tree/solution.java) | `🟡 Medium` | 17 ms | 70.1 MB | 2026-09-24 |
@@ -207,6 +208,7 @@
 | 0703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | [Java](./0703-kth-largest-element-in-a-stream/solution.java) | `🟢 Easy` | 22 ms | 51.6 MB | 2026-11-21 |
 | 0704 | [Binary Search](https://leetcode.com/problems/binary-search/) | [Java](./0704-binary-search/solution.java) | `🟢 Easy` | 0 ms | 48.5 MB | 2026-03-24 |
 | 0705 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | [Java](./0705-design-hashset/solution.java) | `🟢 Easy` | 13 ms | 53.9 MB | 2026-10-30 |
+| 0706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | [Java](./0706-design-hashmap/solution.java) | `🟢 Easy` | 36 ms | 56.8 MB | 2026-12-05 |
 | 0707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | [Java](./0707-design-linked-list/solution.java) | `🟡 Medium` | 10 ms | 46.8 MB | 2026-10-12 |
 | 0709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | [Java](./0709-to-lower-case/solution.java) | `🟢 Easy` | 1 ms | 43.1 MB | 2026-09-18 |
 | 0713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | [Java](./0713-subarray-product-less-than-k/solution.java) | `🟡 Medium` | 2 ms | 48.7 MB | 2026-09-17 |
@@ -389,6 +391,7 @@
 | 3483 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | [Java](./3483-unique-3-digit-even-numbers/solution.java) | `🟢 Easy` | 5 ms | 46.5 MB | 2026-09-13 |
 | 3498 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | [Java](./3498-reverse-degree-of-a-string/solution.java) | `🟢 Easy` | 1 ms | 43.9 MB | 2026-09-20 |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | [Java](./3550-smallest-index-with-digit-sum-equal-to-index/solution.java) | `🟢 Easy` | 1 ms | 45.8 MB | 2026-09-25 |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Java](./3561-resulting-string-after-adjacent-removals/solution.java) | `🟡 Medium` | 93 ms | 47.5 MB | 2026-12-05 |
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | [Java](./3723-maximize-sum-of-squares-of-digits/solution.java) | `🟡 Medium` | 124 ms | 47.7 MB | 2026-10-14 |
 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | [Java](./3727-maximum-alternating-sum-of-squares/solution.java) | `🟡 Medium` | 33 ms | 138.1 MB | 2026-10-13 |
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | [Java](./3731-find-missing-elements/solution.java) | `🟢 Easy` | 2 ms | 46.8 MB | 2026-09-19 |
