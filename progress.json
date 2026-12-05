@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-05T14:54:46.447Z",
-  "totalSolved": 400,
+  "lastSyncedAt": "2026-12-05T23:37:19.961Z",
+  "totalSolved": 401,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -4439,6 +4439,25 @@
           "memory": "42.4 MB",
           "memoryPercentile": "23.89%",
           "timestamp": 1795923361
+        }
+      ]
+    },
+    "4130": {
+      "frontendId": "4130",
+      "title": "Time Needed to Receive Candy",
+      "titleSlug": "time-needed-to-receive-candy",
+      "difficulty": "Medium",
+      "directory": "4130-time-needed-to-receive-candy",
+      "submissions": [
+        {
+          "submissionId": "2210278628",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "2 ms",
+          "runtimePercentile": "50.00%",
+          "memory": "41.7 MB",
+          "memoryPercentile": "100.00%",
+          "timestamp": 1796495315
         }
       ]
     },
@@ -11204,6 +11223,7 @@
     "2209895005",
     "2209993706",
     "2209996874",
-    "2209998228"
+    "2209998228",
+    "2210278628"
   ]
 }

@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **400** | **253** | **135** | **10** | **2026-12-05 20:24:46 IST** |
+| **401** | **253** | **136** | **10** | **2026-12-06 05:07:19 IST** |
 
 ---
 
@@ -417,6 +417,7 @@
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [Java](./4120-count-dominant-elements/solution.java) | `🟢 Easy` | 1 ms | 46.1 MB | 2026-11-22 |
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [Java](./4125-find-the-mirror-exception/solution.java) | `🟢 Easy` | 5 ms | 45.8 MB | 2026-11-29 |
 | 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [Java](./4126-count-valid-k-distance-strings/solution.java) | `🟡 Medium` | 35 ms | 42.4 MB | 2026-11-29 |
+| 4130 | [Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/) | [Java](./4130-time-needed-to-receive-candy/solution.java) | `🟡 Medium` | 2 ms | 41.7 MB | 2026-12-05 |
 | 101210 | [Three Fibonacci Sum](https://leetcode.com/problems/three-fibonacci-sum/) | [Java](./101210-three-fibonacci-sum/solution.java) | `Unknown` | 1 ms | 42.4 MB | 2026-10-11 |
 | 101228 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [Java](./101228-count-consistent-subarrays-i/solution.java) | `Unknown` | 2 ms | 46 MB | 2026-11-15 |
 
