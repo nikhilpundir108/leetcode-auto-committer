@@ -47,7 +47,7 @@ Output: 2
 ## 📈 Submission Details
 
 - **Language:** Java
-- **Runtime:** 15 ms (Beats 23.85%)
-- **Memory:** 52.4 MB (Beats 94.97%)
-- **Submission Date:** 2026-09-02 10:56:51
+- **Runtime:** 24 ms (Beats 5.46%)
+- **Memory:** 54.5 MB (Beats 96.49%)
+- **Submission Date:** 2026-12-06 10:59:01 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/majority-element/)

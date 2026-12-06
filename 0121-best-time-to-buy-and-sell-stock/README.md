@@ -44,7 +44,7 @@ Explanation: In this case, no transactions are done and the max profit = 0.
 ## 📈 Submission Details
 
 - **Language:** Java
-- **Runtime:** 1 ms (Beats 99.95%)
-- **Memory:** 94.4 MB (Beats 51.50%)
-- **Submission Date:** 2026-09-08 09:05:55
+- **Runtime:** 2 ms (Beats 50.84%)
+- **Memory:** 93.5 MB (Beats 95.06%)
+- **Submission Date:** 2026-12-06 11:25:23 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)

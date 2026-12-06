@@ -72,6 +72,6 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 
 - **Language:** Java
 - **Runtime:** 0 ms (Beats 100.00%)
-- **Memory:** 43.5 MB (Beats 61.06%)
-- **Submission Date:** 2026-09-02 09:05:58
+- **Memory:** 42.4 MB (Beats 98.33%)
+- **Submission Date:** 2026-12-06 10:43:33 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/remove-element/)

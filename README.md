@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **401** | **253** | **136** | **10** | **2026-12-06 05:07:19 IST** |
+| **402** | **254** | **136** | **10** | **2026-12-06 20:23:46 IST** |
 
 ---
 
@@ -38,9 +38,9 @@
 | 0022 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | [Java](./0022-generate-parentheses/solution.java) | `🟡 Medium` | 2 ms | 45 MB | 2026-10-02 |
 | 0023 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | [Java](./0023-merge-k-sorted-lists/solution.java) | `🔴 Hard` | 6 ms | 46.3 MB | 2026-11-25 |
 | 0024 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | [Java](./0024-swap-nodes-in-pairs/solution.java) | `🟡 Medium` | 0 ms | 43.2 MB | 2026-10-13 |
-| 0026 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [Java](./0026-remove-duplicates-from-sorted-array/solution.java), [JavaScript](./0026-remove-duplicates-from-sorted-array/solution.js) | `🟢 Easy` | 1 ms | 46.1 MB | 2026-11-02 |
-| 0027 | [Remove Element](https://leetcode.com/problems/remove-element/) | [Java](./0027-remove-element/solution.java) | `🟢 Easy` | 0 ms | 43.5 MB | 2026-09-02 |
-| 0028 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | [Java](./0028-find-the-index-of-the-first-occurrence-in-a-string/solution.java) | `🟢 Easy` | 0 ms | 42.8 MB | 2026-09-15 |
+| 0026 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [Java](./0026-remove-duplicates-from-sorted-array/solution.java), [JavaScript](./0026-remove-duplicates-from-sorted-array/solution.js) | `🟢 Easy` | 1 ms | 46 MB | 2026-12-06 |
+| 0027 | [Remove Element](https://leetcode.com/problems/remove-element/) | [Java](./0027-remove-element/solution.java) | `🟢 Easy` | 0 ms | 42.4 MB | 2026-12-06 |
+| 0028 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | [Java](./0028-find-the-index-of-the-first-occurrence-in-a-string/solution.java) | `🟢 Easy` | 0 ms | 42.3 MB | 2026-12-06 |
 | 0031 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | [Java](./0031-next-permutation/solution.java) | `🟡 Medium` | 0 ms | 44.9 MB | 2026-03-17 |
 | 0032 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | [Java](./0032-longest-valid-parentheses/solution.java) | `🔴 Hard` | 5 ms | 46.4 MB | 2026-10-03 |
 | 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | [Java](./0033-search-in-rotated-sorted-array/solution.java) | `🟡 Medium` | 0 ms | 43.7 MB | 2026-03-25 |
@@ -52,7 +52,7 @@
 | 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | [Java](./0050-powx-n/solution.java) | `🟡 Medium` | 0 ms | 47.7 MB | 2026-03-13 |
 | 0053 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | [Java](./0053-maximum-subarray/solution.java) | `🟡 Medium` | 1 ms | 77.4 MB | 2026-08-04 |
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | [Java](./0054-spiral-matrix/solution.java) | `🟡 Medium` | 0 ms | 43.1 MB | 2026-09-22 |
-| 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | [Java](./0058-length-of-last-word/solution.java) | `🟢 Easy` | 0 ms | 43 MB | 2026-09-18 |
+| 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | [Java](./0058-length-of-last-word/solution.java) | `🟢 Easy` | 0 ms | 42.9 MB | 2026-12-06 |
 | 0059 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | [Java](./0059-spiral-matrix-ii/solution.java) | `🟡 Medium` | 0 ms | 42.3 MB | 2026-11-11 |
 | 0061 | [Rotate List](https://leetcode.com/problems/rotate-list/) | [Java](./0061-rotate-list/solution.java) | `🟡 Medium` | 0 ms | 44.3 MB | 2026-08-02 |
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | [Java](./0066-plus-one/solution.java) | `🟢 Easy` | 0 ms | 43.5 MB | 2026-08-06 |
@@ -62,12 +62,12 @@
 | 0074 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | [Java](./0074-search-a-2d-matrix/solution.java) | `🟡 Medium` | 0 ms | 43.9 MB | 2026-03-25 |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | [Java](./0075-sort-colors/solution.java) | `🟡 Medium` | 0 ms | 43.6 MB | 2026-08-19 |
 | 0076 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | [Java](./0076-minimum-window-substring/solution.java) | `🔴 Hard` | 2 ms | 45.4 MB | 2026-10-12 |
-| 0080 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | [Java](./0080-remove-duplicates-from-sorted-array-ii/solution.java) | `🟡 Medium` | 0 ms | 48.8 MB | 2026-09-03 |
+| 0080 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | [Java](./0080-remove-duplicates-from-sorted-array-ii/solution.java) | `🟡 Medium` | 1 ms | 48.2 MB | 2026-12-06 |
 | 0081 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | [Java](./0081-search-in-rotated-sorted-array-ii/solution.java) | `🟡 Medium` | 0 ms | 45.1 MB | 2026-04-01 |
 | 0082 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | [Java](./0082-remove-duplicates-from-sorted-list-ii/solution.java) | `🟡 Medium` | 1 ms | 44.7 MB | 2026-10-19 |
 | 0083 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | [Java](./0083-remove-duplicates-from-sorted-list/solution.java) | `🟢 Easy` | 0 ms | 45.5 MB | 2026-09-15 |
 | 0086 | [Partition List](https://leetcode.com/problems/partition-list/) | [Java](./0086-partition-list/solution.java) | `🟡 Medium` | 0 ms | 43.3 MB | 2026-10-17 |
-| 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | [Java](./0088-merge-sorted-array/solution.java) | `🟢 Easy` | 0 ms | 43.6 MB | 2026-09-23 |
+| 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | [Java](./0088-merge-sorted-array/solution.java) | `🟢 Easy` | 0 ms | 43.2 MB | 2026-12-06 |
 | 0092 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | [Java](./0092-reverse-linked-list-ii/solution.java) | `🟡 Medium` | 0 ms | 42.4 MB | 2026-10-22 |
 | 0094 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | [Java](./0094-binary-tree-inorder-traversal/solution.java) | `🟢 Easy` | 0 ms | 43.3 MB | 2026-09-17 |
 | 0098 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | [Java](./0098-validate-binary-search-tree/solution.java) | `🟡 Medium` | 0 ms | 44.8 MB | 2026-10-09 |
@@ -86,7 +86,7 @@
 | 0114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | [Java](./0114-flatten-binary-tree-to-linked-list/solution.java) | `🟡 Medium` | 0 ms | 44.1 MB | 2026-09-26 |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | [Java](./0118-pascals-triangle/solution.java) | `🟢 Easy` | 1 ms | 43.6 MB | 2026-09-11 |
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | [Java](./0119-pascals-triangle-ii/solution.java) | `🟢 Easy` | 2 ms | 42.9 MB | 2026-09-11 |
-| 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [Java](./0121-best-time-to-buy-and-sell-stock/solution.java) | `🟢 Easy` | 1 ms | 94.4 MB | 2026-09-08 |
+| 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [Java](./0121-best-time-to-buy-and-sell-stock/solution.java) | `🟢 Easy` | 2 ms | 93.5 MB | 2026-12-06 |
 | 0124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [Java](./0124-binary-tree-maximum-path-sum/solution.java) | `🔴 Hard` | 0 ms | 46.9 MB | 2026-09-21 |
 | 0125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | [Java](./0125-valid-palindrome/solution.java) | `🟢 Easy` | 3 ms | 44.4 MB | 2026-09-18 |
 | 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | [Java](./0128-longest-consecutive-sequence/solution.java) | `🟡 Medium` | 29 ms | 95.7 MB | 2026-08-05 |
@@ -108,12 +108,12 @@
 | 0162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | [Java](./0162-find-peak-element/solution.java) | `🟡 Medium` | 0 ms | 44.3 MB | 2026-09-23 |
 | 0167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | [Java](./0167-two-sum-ii-input-array-is-sorted/solution.java) | `🟡 Medium` | 2 ms | 47.9 MB | 2026-07-21 |
 | 0168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | [Java](./0168-excel-sheet-column-title/solution.java) | `🟢 Easy` | 0 ms | 42.1 MB | 2026-10-27 |
-| 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | [Java](./0169-majority-element/solution.java) | `🟢 Easy` | 15 ms | 52.4 MB | 2026-09-02 |
+| 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | [Java](./0169-majority-element/solution.java) | `🟢 Easy` | 24 ms | 54.5 MB | 2026-12-06 |
 | 0171 | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | [Java](./0171-excel-sheet-column-number/solution.java) | `🟢 Easy` | 1 ms | 43.5 MB | 2026-09-20 |
 | 0175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | [MySQL](./0175-combine-two-tables/solution.sql) | `🟢 Easy` | 330 ms | 0B | 2026-11-28 |
 | 0181 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | [MySQL](./0181-employees-earning-more-than-their-managers/solution.sql) | `🟢 Easy` | 420 ms | 0B | 2026-12-02 |
 | 0182 | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | [MySQL](./0182-duplicate-emails/solution.sql) | `🟢 Easy` | 445 ms | 0B | 2026-12-02 |
-| 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | [Java](./0189-rotate-array/solution.java) | `🟡 Medium` | 1 ms | 61.5 MB | 2026-08-03 |
+| 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | [Java](./0189-rotate-array/solution.java) | `🟡 Medium` | 6 ms | 268.4 MB | 2026-12-06 |
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | [MySQL](./0197-rising-temperature/solution.sql) | `🟢 Easy` | 465 ms | 0B | 2026-11-28 |
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Java](./0199-binary-tree-right-side-view/solution.java) | `🟡 Medium` | 0 ms | 43.4 MB | 2026-09-23 |
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | [Java](./0202-happy-number/solution.java) | `🟢 Easy` | 1 ms | 42.5 MB | 2026-09-11 |
@@ -418,6 +418,7 @@
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [Java](./4125-find-the-mirror-exception/solution.java) | `🟢 Easy` | 5 ms | 45.8 MB | 2026-11-29 |
 | 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [Java](./4126-count-valid-k-distance-strings/solution.java) | `🟡 Medium` | 35 ms | 42.4 MB | 2026-11-29 |
 | 4130 | [Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/) | [Java](./4130-time-needed-to-receive-candy/solution.java) | `🟡 Medium` | 2 ms | 41.7 MB | 2026-12-05 |
+| 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [Java](./4134-k-step-array-simulation/solution.java) | `🟢 Easy` | 8 ms | 46.5 MB | 2026-12-06 |
 | 101210 | [Three Fibonacci Sum](https://leetcode.com/problems/three-fibonacci-sum/) | [Java](./101210-three-fibonacci-sum/solution.java) | `Unknown` | 1 ms | 42.4 MB | 2026-10-11 |
 | 101228 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [Java](./101228-count-consistent-subarrays-i/solution.java) | `Unknown` | 2 ms | 46 MB | 2026-11-15 |
 

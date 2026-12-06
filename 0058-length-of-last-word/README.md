@@ -52,6 +52,6 @@ Explanation: The last word is "joyboy" with length 6.
 
 - **Language:** Java
 - **Runtime:** 0 ms (Beats 100.00%)
-- **Memory:** 43 MB (Beats 68.58%)
-- **Submission Date:** 2026-09-18 10:25:27 IST
+- **Memory:** 42.9 MB (Beats 15.90%)
+- **Submission Date:** 2026-12-06 11:35:49 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/length-of-last-word/)

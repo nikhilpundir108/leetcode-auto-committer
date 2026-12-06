@@ -54,7 +54,7 @@ rotate 2 steps to the right: [3,99,-1,-100]
 ## 📈 Submission Details
 
 - **Language:** Java
-- **Runtime:** 1 ms (Beats 67.25%)
-- **Memory:** 61.5 MB (Beats 61.35%)
-- **Submission Date:** 2026-08-03 17:07:27
+- **Runtime:** 6 ms (Beats 29.97%)
+- **Memory:** 268.4 MB (Beats 48.22%)
+- **Submission Date:** 2026-12-06 11:18:52 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/rotate-array/)

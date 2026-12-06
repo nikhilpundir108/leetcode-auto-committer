@@ -3,8 +3,8 @@
  * Difficulty: Easy
  * Language: Java
  * Runtime: 0 ms (Beats 100.00%)
- * Memory: 43.6 MB (Beats 78.24%)
- * Solved At: 2026-09-23 10:51:18 IST
+ * Memory: 43.2 MB (Beats 67.52%)
+ * Solved At: 2026-12-06 10:40:09 IST
  * Link: https://leetcode.com/problems/merge-sorted-array/
  */
 
@@ -13,21 +13,17 @@ class Solution {
         int k = m + n - 1;
         int i = m - 1;
         int j = n - 1;
+
         while (i >= 0 && j >= 0) {
-            if (nums1[i] > nums2[j]) {
-                nums1[k] = nums1[i];
-                i--;
-                k--;
-            } else {
-                nums1[k] = nums2[j];
-                j--;
-                k--;
+            if (nums1[i] >= nums2[j]) {
+                nums1[k--] = nums1[i--];
+            } else if (nums1[i] < nums2[j]) {
+                nums1[k--] = nums2[j--];
             }
         }
+
         while (j >= 0) {
-            nums1[k] = nums2[j];
-            j--;
-            k--;
+            nums1[k--] = nums2[j--];
         }
     }
 }

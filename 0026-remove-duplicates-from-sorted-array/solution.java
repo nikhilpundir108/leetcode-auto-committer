@@ -2,21 +2,24 @@
  * Problem: Remove Duplicates from Sorted Array (LeetCode #26)
  * Difficulty: Easy
  * Language: Java
- * Runtime: 1 ms (Beats 82.21%)
- * Memory: 46.1 MB (Beats 91.08%)
- * Solved At: 2026-11-02 24:24:09 IST
+ * Runtime: 1 ms (Beats 96.66%)
+ * Memory: 46 MB (Beats 90.88%)
+ * Solved At: 2026-12-06 10:46:58 IST
  * Link: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
  */
 
 class Solution {
     public int removeDuplicates(int[] nums) {
+        int n = nums.length;
         int k = 1;
-        for (int i = 1; i < nums.length; i++) {
+        int count = 1;
+
+        for (int i = 1; i < n; i++) {
             if (nums[i] != nums[i - 1]) {
-                nums[k] = nums[i];
-                k++;
+                nums[k++] = nums[i];
+                count++;
             }
         }
-        return k;
+        return count;
     }
 }

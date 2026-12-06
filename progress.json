@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-05T23:37:19.961Z",
-  "totalSolved": 401,
+  "lastSyncedAt": "2026-12-06T14:53:46.720Z",
+  "totalSolved": 402,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -4461,6 +4461,25 @@
         }
       ]
     },
+    "4134": {
+      "frontendId": "4134",
+      "title": "K-Step Array Simulation",
+      "titleSlug": "k-step-array-simulation",
+      "difficulty": "Easy",
+      "directory": "4134-k-step-array-simulation",
+      "submissions": [
+        {
+          "submissionId": "2210556973",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "8 ms",
+          "runtimePercentile": "12.90%",
+          "memory": "46.5 MB",
+          "memoryPercentile": "80.03%",
+          "timestamp": 1796535939
+        }
+      ]
+    },
     "101210": {
       "frontendId": "101210",
       "title": "Three Fibonacci Sum",
@@ -4777,6 +4796,16 @@
           "memory": "52.4 MB",
           "memoryPercentile": "94.97%",
           "timestamp": 1788346611
+        },
+        {
+          "submissionId": "2210548288",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "24 ms",
+          "runtimePercentile": "5.46%",
+          "memory": "54.5 MB",
+          "memoryPercentile": "96.49%",
+          "timestamp": 1796534941
         }
       ]
     },
@@ -5239,6 +5268,16 @@
           "memory": "43 MB",
           "memoryPercentile": "68.58%",
           "timestamp": 1789707327
+        },
+        {
+          "submissionId": "2210567737",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "42.9 MB",
+          "memoryPercentile": "15.90%",
+          "timestamp": 1796537149
         }
       ]
     },
@@ -5356,6 +5395,16 @@
           "memory": "43.6 MB",
           "memoryPercentile": "78.24%",
           "timestamp": 1790140878
+        },
+        {
+          "submissionId": "2210539056",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "43.2 MB",
+          "memoryPercentile": "67.52%",
+          "timestamp": 1796533809
         }
       ]
     },
@@ -5434,6 +5483,16 @@
           "memory": "94.4 MB",
           "memoryPercentile": "51.50%",
           "timestamp": 1788858355
+        },
+        {
+          "submissionId": "2210562136",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "2 ms",
+          "runtimePercentile": "50.84%",
+          "memory": "93.5 MB",
+          "memoryPercentile": "95.06%",
+          "timestamp": 1796536523
         }
       ]
     },
@@ -5675,6 +5734,16 @@
           "memory": "46.1 MB",
           "memoryPercentile": "91.08%",
           "timestamp": 1793559249
+        },
+        {
+          "submissionId": "2210542254",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "96.66%",
+          "memory": "46 MB",
+          "memoryPercentile": "90.88%",
+          "timestamp": 1796534218
         }
       ]
     },
@@ -6467,6 +6536,16 @@
           "memory": "61.5 MB",
           "memoryPercentile": "61.35%",
           "timestamp": 1785776847
+        },
+        {
+          "submissionId": "2210558705",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "6 ms",
+          "runtimePercentile": "29.97%",
+          "memory": "268.4 MB",
+          "memoryPercentile": "48.22%",
+          "timestamp": 1796536132
         }
       ]
     },
@@ -6701,6 +6780,16 @@
           "memory": "43.5 MB",
           "memoryPercentile": "61.06%",
           "timestamp": 1788339958
+        },
+        {
+          "submissionId": "2210540670",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "42.4 MB",
+          "memoryPercentile": "98.33%",
+          "timestamp": 1796534013
         }
       ]
     },
@@ -6913,6 +7002,16 @@
           "memory": "48.8 MB",
           "memoryPercentile": "51.18%",
           "timestamp": 1788415761
+        },
+        {
+          "submissionId": "2210545549",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "63.92%",
+          "memory": "48.2 MB",
+          "memoryPercentile": "58.15%",
+          "timestamp": 1796534618
         }
       ]
     },
@@ -7551,6 +7650,16 @@
           "memory": "42.8 MB",
           "memoryPercentile": "81.75%",
           "timestamp": 1789450127
+        },
+        {
+          "submissionId": "2210569259",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "42.3 MB",
+          "memoryPercentile": "84.76%",
+          "timestamp": 1796537314
         }
       ]
     },
@@ -11224,6 +11333,16 @@
     "2209993706",
     "2209996874",
     "2209998228",
-    "2210278628"
+    "2210278628",
+    "2210539056",
+    "2210540670",
+    "2210542254",
+    "2210545549",
+    "2210548288",
+    "2210556973",
+    "2210558705",
+    "2210562136",
+    "2210567737",
+    "2210569259"
   ]
 }

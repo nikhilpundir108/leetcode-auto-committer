@@ -2,9 +2,9 @@
  * Problem: Rotate Array (LeetCode #189)
  * Difficulty: Medium
  * Language: Java
- * Runtime: 1 ms (Beats 67.25%)
- * Memory: 61.5 MB (Beats 61.35%)
- * Solved At: 2026-08-03 17:07:27
+ * Runtime: 6 ms (Beats 29.97%)
+ * Memory: 268.4 MB (Beats 48.22%)
+ * Solved At: 2026-12-06 11:18:52 IST
  * Link: https://leetcode.com/problems/rotate-array/
  */
 
