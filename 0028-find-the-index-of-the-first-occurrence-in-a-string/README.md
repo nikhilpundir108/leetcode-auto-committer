@@ -41,6 +41,6 @@ Explanation: "leeto" did not occur in "leetcode", so we return -1.
 
 - **Language:** Java
 - **Runtime:** 0 ms (Beats 100.00%)
-- **Memory:** 42.3 MB (Beats 84.76%)
-- **Submission Date:** 2026-12-06 11:38:34 IST
+- **Memory:** 42.5 MB (Beats 73.16%)
+- **Submission Date:** 2026-12-07 20:20:28 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/)
