@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **402** | **254** | **136** | **10** | **2026-12-07 23:24:00 IST** |
+| **403** | **254** | **137** | **10** | **2026-12-08 22:57:34 IST** |
 
 ---
 
@@ -330,6 +330,7 @@
 | 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | [Java](./2215-find-the-difference-of-two-arrays/solution.java) | `🟢 Easy` | 9 ms | 47.1 MB | 2026-09-13 |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | [Java](./2235-add-two-integers/solution.java) | `🟢 Easy` | 0 ms | 42.1 MB | 2026-09-07 |
 | 2236 | [Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | [Java](./2236-root-equals-sum-of-children/solution.java) | `🟢 Easy` | 0 ms | 43 MB | 2026-09-25 |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | [Java](./2256-minimum-average-difference/solution.java) | `🟡 Medium` | 7 ms | 92.1 MB | 2026-12-08 |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | [Java](./2267-check-if-there-is-a-valid-parentheses-string-path/solution.java) | `🔴 Hard` | 65 ms | 48.8 MB | 2026-09-29 |
 | 2269 | [Find the K-Beauty of a Number](https://leetcode.com/problems/find-the-k-beauty-of-a-number/) | [Java](./2269-find-the-k-beauty-of-a-number/solution.java) | `🟢 Easy` | 1 ms | 42.2 MB | 2026-09-17 |
 | 2331 | [Evaluate Boolean Binary Tree](https://leetcode.com/problems/evaluate-boolean-binary-tree/) | [Java](./2331-evaluate-boolean-binary-tree/solution.java) | `🟢 Easy` | 0 ms | 46.3 MB | 2026-09-29 |

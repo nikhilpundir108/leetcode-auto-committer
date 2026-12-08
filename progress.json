@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-07T17:54:00.396Z",
-  "totalSolved": 402,
+  "lastSyncedAt": "2026-12-08T17:27:34.677Z",
+  "totalSolved": 403,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -2226,6 +2226,35 @@
           "memory": "43 MB",
           "memoryPercentile": "68.25%",
           "timestamp": 1790350427
+        }
+      ]
+    },
+    "2256": {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "titleSlug": "minimum-average-difference",
+      "difficulty": "Medium",
+      "directory": "2256-minimum-average-difference",
+      "submissions": [
+        {
+          "submissionId": "2212257221",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "8 ms",
+          "runtimePercentile": "9.86%",
+          "memory": "101 MB",
+          "memoryPercentile": "5.16%",
+          "timestamp": 1796726213
+        },
+        {
+          "submissionId": "2212263362",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "7 ms",
+          "runtimePercentile": "20.19%",
+          "memory": "92.1 MB",
+          "memoryPercentile": "79.34%",
+          "timestamp": 1796726734
         }
       ]
     },
@@ -11354,6 +11383,8 @@
     "2210562136",
     "2210567737",
     "2210569259",
-    "2211588410"
+    "2211588410",
+    "2212257221",
+    "2212263362"
   ]
 }
