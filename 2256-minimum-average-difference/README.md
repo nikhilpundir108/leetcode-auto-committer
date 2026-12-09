@@ -60,7 +60,7 @@ The average difference of index 0 is: |0 / 1 - 0| = |0 - 0| = 0.
 ## 📈 Submission Details
 
 - **Language:** Java
-- **Runtime:** 7 ms (Beats 20.19%)
-- **Memory:** 92.1 MB (Beats 79.34%)
-- **Submission Date:** 2026-12-08 16:15:34 IST
+- **Runtime:** 4 ms (Beats 97.66%)
+- **Memory:** 92.3 MB (Beats 35.17%)
+- **Submission Date:** 2026-12-09 20:20:36 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/minimum-average-difference/)
