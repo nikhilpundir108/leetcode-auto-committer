@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **403** | **254** | **137** | **10** | **2026-12-10 01:11:54 IST** |
+| **404** | **254** | **138** | **10** | **2026-12-10 17:34:43 IST** |
 
 ---
 
@@ -333,6 +333,7 @@
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | [Java](./2256-minimum-average-difference/solution.java) | `🟡 Medium` | 4 ms | 92.3 MB | 2026-12-09 |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | [Java](./2267-check-if-there-is-a-valid-parentheses-string-path/solution.java) | `🔴 Hard` | 65 ms | 48.8 MB | 2026-09-29 |
 | 2269 | [Find the K-Beauty of a Number](https://leetcode.com/problems/find-the-k-beauty-of-a-number/) | [Java](./2269-find-the-k-beauty-of-a-number/solution.java) | `🟢 Easy` | 1 ms | 42.2 MB | 2026-09-17 |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | [Java](./2295-replace-elements-in-an-array/solution.java) | `🟡 Medium` | 39 ms | 142.5 MB | 2026-12-10 |
 | 2331 | [Evaluate Boolean Binary Tree](https://leetcode.com/problems/evaluate-boolean-binary-tree/) | [Java](./2331-evaluate-boolean-binary-tree/solution.java) | `🟢 Easy` | 0 ms | 46.3 MB | 2026-09-29 |
 | 2351 | [First Letter to Appear Twice](https://leetcode.com/problems/first-letter-to-appear-twice/) | [Java](./2351-first-letter-to-appear-twice/solution.java) | `🟢 Easy` | 0 ms | 43.1 MB | 2026-09-13 |
 | 2367 | [Number of Arithmetic Triplets](https://leetcode.com/problems/number-of-arithmetic-triplets/) | [Java](./2367-number-of-arithmetic-triplets/solution.java) | `🟢 Easy` | 2 ms | 43.1 MB | 2026-09-13 |

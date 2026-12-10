@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-09T19:41:54.947Z",
-  "totalSolved": 403,
+  "lastSyncedAt": "2026-12-10T12:04:43.239Z",
+  "totalSolved": 404,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -2313,6 +2313,35 @@
           "memory": "42.2 MB",
           "memoryPercentile": "74.57%",
           "timestamp": 1789638455
+        }
+      ]
+    },
+    "2295": {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "titleSlug": "replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "directory": "2295-replace-elements-in-an-array",
+      "submissions": [
+        {
+          "submissionId": "2213878546",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "66 ms",
+          "runtimePercentile": "5.34%",
+          "memory": "142.3 MB",
+          "memoryPercentile": "78.64%",
+          "timestamp": 1796898146
+        },
+        {
+          "submissionId": "2213879058",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "39 ms",
+          "runtimePercentile": "78.64%",
+          "memory": "142.5 MB",
+          "memoryPercentile": "53.40%",
+          "timestamp": 1796898195
         }
       ]
     },
@@ -11396,6 +11425,8 @@
     "2211588410",
     "2212257221",
     "2212263362",
-    "2213247579"
+    "2213247579",
+    "2213878546",
+    "2213879058"
   ]
 }
