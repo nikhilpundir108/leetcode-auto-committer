@@ -67,7 +67,7 @@ We return the array [2,1].
 ## 📈 Submission Details
 
 - **Language:** Java
-- **Runtime:** 39 ms (Beats 78.64%)
-- **Memory:** 142.5 MB (Beats 53.40%)
-- **Submission Date:** 2026-12-10 15:53:15 IST
+- **Runtime:** 39 ms (Beats 73.67%)
+- **Memory:** 142.4 MB (Beats 43.66%)
+- **Submission Date:** 2026-12-11 20:41:07 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/replace-elements-in-an-array/)
