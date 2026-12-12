@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-12T04:47:40.062Z",
-  "totalSolved": 404,
+  "lastSyncedAt": "2026-12-12T21:16:39.772Z",
+  "totalSolved": 405,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -3979,6 +3979,35 @@
           "memory": "46.8 MB",
           "memoryPercentile": "55.21%",
           "timestamp": 1789817612
+        }
+      ]
+    },
+    "3732": {
+      "frontendId": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "titleSlug": "maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "directory": "3732-maximum-product-of-three-elements-after-one-replacement",
+      "submissions": [
+        {
+          "submissionId": "2215451786",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "4 ms",
+          "runtimePercentile": "95.41%",
+          "memory": "96.5 MB",
+          "memoryPercentile": "68.81%",
+          "timestamp": 1797083628
+        },
+        {
+          "submissionId": "2215453214",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "5 ms",
+          "runtimePercentile": "94.50%",
+          "memory": "96.3 MB",
+          "memoryPercentile": "88.07%",
+          "timestamp": 1797083767
         }
       ]
     },
@@ -11438,6 +11467,8 @@
     "2213247579",
     "2213878546",
     "2213879058",
-    "2214821019"
+    "2214821019",
+    "2215451786",
+    "2215453214"
   ]
 }

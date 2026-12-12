@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **404** | **254** | **138** | **10** | **2026-12-12 10:17:40 IST** |
+| **405** | **254** | **139** | **10** | **2026-12-13 02:46:39 IST** |
 
 ---
 
@@ -397,6 +397,7 @@
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | [Java](./3723-maximize-sum-of-squares-of-digits/solution.java) | `🟡 Medium` | 124 ms | 47.7 MB | 2026-10-14 |
 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | [Java](./3727-maximum-alternating-sum-of-squares/solution.java) | `🟡 Medium` | 33 ms | 138.1 MB | 2026-10-13 |
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | [Java](./3731-find-missing-elements/solution.java) | `🟢 Easy` | 2 ms | 46.8 MB | 2026-09-19 |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Java](./3732-maximum-product-of-three-elements-after-one-replacement/solution.java) | `🟡 Medium` | 5 ms | 96.3 MB | 2026-12-12 |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | [Java](./3736-minimum-moves-to-equal-array-elements-iii/solution.java) | `🟢 Easy` | 2 ms | 45.7 MB | 2026-11-03 |
 | 3783 | [Mirror Distance of an Integer](https://leetcode.com/problems/mirror-distance-of-an-integer/) | [Java](./3783-mirror-distance-of-an-integer/solution.java) | `🟢 Easy` | 1 ms | 42.6 MB | 2026-09-08 |
 | 3870 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | [Java](./3870-count-commas-in-range/solution.java) | `🟢 Easy` | 1 ms | 42.7 MB | 2026-09-08 |
