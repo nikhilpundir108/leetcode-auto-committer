@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **405** | **254** | **139** | **10** | **2026-12-13 02:46:39 IST** |
+| **406** | **255** | **139** | **10** | **2026-12-13 16:20:31 IST** |
 
 ---
 
@@ -307,6 +307,7 @@
 | 1812 | [Determine Color of a Chessboard Square](https://leetcode.com/problems/determine-color-of-a-chessboard-square/) | [Java](./1812-determine-color-of-a-chessboard-square/solution.java) | `🟢 Easy` | 0 ms | 42.8 MB | 2026-09-07 |
 | 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | [Java](./1822-sign-of-the-product-of-an-array/solution.java) | `🟢 Easy` | 0 ms | 44.9 MB | 2026-09-17 |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | [Java](./1832-check-if-the-sentence-is-pangram/solution.java) | `🟢 Easy` | 4 ms | 43 MB | 2026-09-08 |
+| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | [Java](./1844-replace-all-digits-with-characters/solution.java) | `🟢 Easy` | 1 ms | 42.6 MB | 2026-12-13 |
 | 1848 | [Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/) | [Java](./1848-minimum-distance-to-the-target-element/solution.java) | `🟢 Easy` | 1 ms | 45.1 MB | 2026-09-08 |
 | 1903 | [Largest Odd Number in String](https://leetcode.com/problems/largest-odd-number-in-string/) | [Java](./1903-largest-odd-number-in-string/solution.java) | `🟢 Easy` | 1 ms | 47 MB | 2026-09-10 |
 | 1910 | [Remove All Occurrences of a Substring](https://leetcode.com/problems/remove-all-occurrences-of-a-substring/) | [Java](./1910-remove-all-occurrences-of-a-substring/solution.java) | `🟡 Medium` | 8 ms | 44.9 MB | 2025-10-05 |
