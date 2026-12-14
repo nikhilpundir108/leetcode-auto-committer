@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **406** | **255** | **139** | **10** | **2026-12-13 16:20:31 IST** |
+| **407** | **255** | **140** | **10** | **2026-12-15 05:24:59 IST** |
 
 ---
 
@@ -215,6 +215,7 @@
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | [Java](./0724-find-pivot-index/solution.java) | `🟢 Easy` | 1 ms | 47.3 MB | 2026-09-02 |
 | 0725 | [Split Linked List in Parts](https://leetcode.com/problems/split-linked-list-in-parts/) | [Java](./0725-split-linked-list-in-parts/solution.java) | `🟡 Medium` | 0 ms | 44.2 MB | 2026-11-02 |
 | 0728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | [Java](./0728-self-dividing-numbers/solution.java) | `🟢 Easy` | 2 ms | 42.4 MB | 2026-11-13 |
+| 0735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | [Java](./0735-asteroid-collision/solution.java) | `🟡 Medium` | 5 ms | 46.5 MB | 2026-12-14 |
 | 0744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | [Java](./0744-find-smallest-letter-greater-than-target/solution.java) | `🟢 Easy` | 0 ms | 45.8 MB | 2026-11-25 |
 | 0747 | [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | [Java](./0747-largest-number-at-least-twice-of-others/solution.java) | `🟢 Easy` | 0 ms | 43.1 MB | 2026-09-01 |
 | 0771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | [Java](./0771-jewels-and-stones/solution.java) | `🟢 Easy` | 0 ms | 42.9 MB | 2026-09-18 |
