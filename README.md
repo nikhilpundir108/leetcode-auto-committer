@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **407** | **255** | **140** | **10** | **2026-12-15 05:24:59 IST** |
+| **409** | **255** | **141** | **11** | **2026-12-15 23:10:09 IST** |
 
 ---
 
@@ -62,6 +62,7 @@
 | 0074 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | [Java](./0074-search-a-2d-matrix/solution.java) | `🟡 Medium` | 0 ms | 43.9 MB | 2026-03-25 |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | [Java](./0075-sort-colors/solution.java) | `🟡 Medium` | 0 ms | 43.6 MB | 2026-08-19 |
 | 0076 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | [Java](./0076-minimum-window-substring/solution.java) | `🔴 Hard` | 2 ms | 45.4 MB | 2026-10-12 |
+| 0078 | [Subsets](https://leetcode.com/problems/subsets/) | [Java](./0078-subsets/solution.java) | `🟡 Medium` | 1 ms | 43.4 MB | 2026-12-15 |
 | 0080 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | [Java](./0080-remove-duplicates-from-sorted-array-ii/solution.java) | `🟡 Medium` | 1 ms | 48.2 MB | 2026-12-06 |
 | 0081 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | [Java](./0081-search-in-rotated-sorted-array-ii/solution.java) | `🟡 Medium` | 0 ms | 45.1 MB | 2026-04-01 |
 | 0082 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | [Java](./0082-remove-duplicates-from-sorted-list-ii/solution.java) | `🟡 Medium` | 1 ms | 44.7 MB | 2026-10-19 |
@@ -146,6 +147,7 @@
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [Java](./0283-move-zeroes/solution.java) | `🟢 Easy` | 2 ms | 48 MB | 2026-09-02 |
 | 0290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | [Java](./0290-word-pattern/solution.java) | `🟢 Easy` | 1 ms | 42.3 MB | 2026-11-11 |
 | 0292 | [Nim Game](https://leetcode.com/problems/nim-game/) | [Java](./0292-nim-game/solution.java) | `🟢 Easy` | 0 ms | 42.2 MB | 2026-09-25 |
+| 0297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Java](./0297-serialize-and-deserialize-binary-tree/solution.java) | `🔴 Hard` | 7 ms | 48 MB | 2026-12-15 |
 | 0301 | [Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | [Java](./0301-remove-invalid-parentheses/solution.java) | `🔴 Hard` | 688 ms | 53.3 MB | 2026-10-07 |
 | 0303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | [Java](./0303-range-sum-query-immutable/solution.java) | `🟢 Easy` | 7 ms | 47.7 MB | 2026-09-18 |
 | 0324 | [Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/) | [Java](./0324-wiggle-sort-ii/solution.java) | `🟡 Medium` | 8 ms | 48.9 MB | 2026-10-12 |

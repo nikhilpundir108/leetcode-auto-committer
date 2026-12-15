@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-14T23:54:59.859Z",
-  "totalSolved": 407,
+  "lastSyncedAt": "2026-12-15T17:40:09.956Z",
+  "totalSolved": 409,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -10794,6 +10794,44 @@
           "timestamp": 1797235470
         }
       ]
+    },
+    "0078": {
+      "frontendId": "78",
+      "title": "Subsets",
+      "titleSlug": "subsets",
+      "difficulty": "Medium",
+      "directory": "0078-subsets",
+      "submissions": [
+        {
+          "submissionId": "2217574864",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "98.90%",
+          "memory": "43.4 MB",
+          "memoryPercentile": "90.46%",
+          "timestamp": 1797329768
+        }
+      ]
+    },
+    "0297": {
+      "frontendId": "297",
+      "title": "Serialize and Deserialize Binary Tree",
+      "titleSlug": "serialize-and-deserialize-binary-tree",
+      "difficulty": "Hard",
+      "directory": "0297-serialize-and-deserialize-binary-tree",
+      "submissions": [
+        {
+          "submissionId": "2217723047",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "7 ms",
+          "runtimePercentile": "98.32%",
+          "memory": "48 MB",
+          "memoryPercentile": "24.89%",
+          "timestamp": 1797344916
+        }
+      ]
     }
   },
   "syncedSubmissionIds": [
@@ -11509,6 +11547,8 @@
     "2215451786",
     "2215453214",
     "2215994834",
-    "2216700850"
+    "2216700850",
+    "2217574864",
+    "2217723047"
   ]
 }
