@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-15T17:40:09.956Z",
-  "totalSolved": 409,
+  "lastSyncedAt": "2026-12-19T09:32:01.702Z",
+  "totalSolved": 415,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -754,6 +754,25 @@
           "memory": "42.9 MB",
           "memoryPercentile": "100.00%",
           "timestamp": 1793995410
+        }
+      ]
+    },
+    "1455": {
+      "frontendId": "1455",
+      "title": "Check If a Word Occurs As a Prefix of Any Word in a Sentence",
+      "titleSlug": "check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence",
+      "difficulty": "Easy",
+      "directory": "1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence",
+      "submissions": [
+        {
+          "submissionId": "2220355696",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "42.2 MB",
+          "memoryPercentile": "57.07%",
+          "timestamp": 1797671164
         }
       ]
     },
@@ -1766,6 +1785,25 @@
         }
       ]
     },
+    "1961": {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "titleSlug": "check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "directory": "1961-check-if-string-is-a-prefix-of-array",
+      "submissions": [
+        {
+          "submissionId": "2220348320",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "99.27%",
+          "memory": "43.6 MB",
+          "memoryPercentile": "26.41%",
+          "timestamp": 1797670436
+        }
+      ]
+    },
     "1979": {
       "frontendId": "1979",
       "title": "Find Greatest Common Divisor of Array",
@@ -2172,6 +2210,35 @@
         }
       ]
     },
+    "2185": {
+      "frontendId": "2185",
+      "title": "Counting Words With a Given Prefix",
+      "titleSlug": "counting-words-with-a-given-prefix",
+      "difficulty": "Easy",
+      "directory": "2185-counting-words-with-a-given-prefix",
+      "submissions": [
+        {
+          "submissionId": "2220356817",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "33.91%",
+          "memory": "43.6 MB",
+          "memoryPercentile": "83.50%",
+          "timestamp": 1797671277
+        },
+        {
+          "submissionId": "2220357465",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "43.5 MB",
+          "memoryPercentile": "83.50%",
+          "timestamp": 1797671341
+        }
+      ]
+    },
     "2190": {
       "frontendId": "2190",
       "title": "Most Frequent Number Following Key In an Array",
@@ -2245,6 +2312,25 @@
           "memory": "43 MB",
           "memoryPercentile": "68.25%",
           "timestamp": 1790350427
+        }
+      ]
+    },
+    "2255": {
+      "frontendId": "2255",
+      "title": "Count Prefixes of a Given String",
+      "titleSlug": "count-prefixes-of-a-given-string",
+      "difficulty": "Easy",
+      "directory": "2255-count-prefixes-of-a-given-string",
+      "submissions": [
+        {
+          "submissionId": "2220351666",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "97.84%",
+          "memory": "44 MB",
+          "memoryPercentile": "91.85%",
+          "timestamp": 1797670763
         }
       ]
     },
@@ -10830,6 +10916,64 @@
           "memory": "48 MB",
           "memoryPercentile": "24.89%",
           "timestamp": 1797344916
+        },
+        {
+          "submissionId": "2218470118",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "7 ms",
+          "runtimePercentile": "98.38%",
+          "memory": "47.8 MB",
+          "memoryPercentile": "37.48%",
+          "timestamp": 1797430607
+        },
+        {
+          "submissionId": "2219317793",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "7 ms",
+          "runtimePercentile": "98.38%",
+          "memory": "47.7 MB",
+          "memoryPercentile": "37.48%",
+          "timestamp": 1797527070
+        }
+      ]
+    },
+    "0445": {
+      "frontendId": "445",
+      "title": "Add Two Numbers II",
+      "titleSlug": "add-two-numbers-ii",
+      "difficulty": "Medium",
+      "directory": "0445-add-two-numbers-ii",
+      "submissions": [
+        {
+          "submissionId": "2219640300",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "5 ms",
+          "runtimePercentile": "38.15%",
+          "memory": "46.1 MB",
+          "memoryPercentile": "42.37%",
+          "timestamp": 1797576874
+        }
+      ]
+    },
+    "0669": {
+      "frontendId": "669",
+      "title": "Trim a Binary Search Tree",
+      "titleSlug": "trim-a-binary-search-tree",
+      "difficulty": "Medium",
+      "directory": "0669-trim-a-binary-search-tree",
+      "submissions": [
+        {
+          "submissionId": "2219646242",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "45.8 MB",
+          "memoryPercentile": "92.47%",
+          "timestamp": 1797577449
         }
       ]
     }
@@ -11549,6 +11693,15 @@
     "2215994834",
     "2216700850",
     "2217574864",
-    "2217723047"
+    "2217723047",
+    "2218470118",
+    "2219317793",
+    "2219640300",
+    "2219646242",
+    "2220348320",
+    "2220351666",
+    "2220355696",
+    "2220356817",
+    "2220357465"
   ]
 }

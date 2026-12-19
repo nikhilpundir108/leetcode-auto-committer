@@ -41,7 +41,7 @@ Output: []
 ## 📈 Submission Details
 
 - **Language:** Java
-- **Runtime:** 7 ms (Beats 98.32%)
-- **Memory:** 48 MB (Beats 24.89%)
-- **Submission Date:** 2026-12-15 19:58:36 IST
+- **Runtime:** 7 ms (Beats 98.38%)
+- **Memory:** 47.7 MB (Beats 37.48%)
+- **Submission Date:** 2026-12-17 22:34:30 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)
